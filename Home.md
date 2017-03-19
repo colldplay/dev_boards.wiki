@@ -1,12 +1,11 @@
-#Development boards
+# Development boards
 
 Self help info on development boards used.
 
 ## RPi-3
 
- - pinout:
-![pinout](https://developer.microsoft.com/en-us/windows/iot/docs/pinmappingsrpi)
-
+ - GPIO pinout:
+<img src = https://az835927.vo.msecnd.net/sites/iot/Resources/images/PinMappings/RP2_Pinout.png width ="700" >
 
 ## Beaglebone
 

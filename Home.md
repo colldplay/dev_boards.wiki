@@ -25,7 +25,7 @@ sudo apt-get install i2c-tools
 ```
 check */etc/modprobe.d/raspi-blacklist.conf* and comment out *blacklist i2c-bcm2708*
 
-`sudo i2cdetect -y 1`
+`sudo i2cdetect -y 1` (bus-1)
 ## Beaglebone
 
 ## Jetson

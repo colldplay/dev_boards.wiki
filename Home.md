@@ -16,8 +16,16 @@ interface wlan0
 static ip_address=192.168.x.x
 static routers=192.168.x.x
 static domain_name_servers=192.168.x.x (same as above) 
-```
 
+```
+ - i2c tools:
+```terminal
+sudo apt-get install python-smbus
+sudo apt-get install i2c-tools
+```
+check */etc/modprobe.d/raspi-blacklist.conf*
+
+<sudo i2cdetect -y 1> 
 ## Beaglebone
 
 ## Jetson

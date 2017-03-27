@@ -23,8 +23,7 @@ static domain_name_servers=192.168.x.x (same as above)
 sudo apt-get install python-smbus
 sudo apt-get install i2c-tools
 ```
-check */etc/modprobe.d/raspi-blacklist.conf*
-comment out *blacklist i2c-bcm2708*
+check */etc/modprobe.d/raspi-blacklist.conf* and comment out *blacklist i2c-bcm2708*
 
 `sudo i2cdetect -y 1`
 ## Beaglebone

@@ -29,6 +29,11 @@ sudo apt-get install i2c-tools
 - add `dtparam=i2c1=on` in /boot/config.txt
 - reboot
 - `sudo i2cdetect -y 1` (bus-1)
+
+### Sensors
+
+- IMU [MPU6050](https://github.com/richardghirst/PiBits/tree/master/MPU6050-Pi-Demo)
+
 ## Beaglebone
 
 ## Jetson
